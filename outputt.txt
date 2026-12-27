@@ -1,0 +1,153 @@
+PS C:\Users\prachi sarin\OneDrive> cd "C:\Users\prachi sarin\OneDrive\SmartWordSearch"
+PS C:\Users\prachi sarin\OneDrive\SmartWordSearch> .\venv\Scripts\python.exe app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+127.0.0.1 - - [02/Nov/2026 18:50:35] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\trie.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+127.0.0.1 - - [02/Nov/2026 18:57:00] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:02] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:06] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:07] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:08] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:08] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:08] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:09] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 18:57:09] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:02:02] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:02:03] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:02:06] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:02:25] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:03:40] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:03:42] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:03:45] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:04:55] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:05:06] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:05:10] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:14] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:16] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:17] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:19] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:20] "GET /suggest?q=appp HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:20] "GET /suggest?q=apppp HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:20] "GET /suggest?q=appppp HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:20] "GET /suggest?q=apppp HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:21] "GET /suggest?q=appp HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:21] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:21] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:21] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:50] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:50] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:51] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:06:53] "GET /search?q=app HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\trie.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+PS C:\Users\prachi sarin\OneDrive\SmartWordSearch> .\venv\Scripts\python.exe app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+127.0.0.1 - - [02/Nov/2026 19:08:23] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:08:25] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:08:25] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:08:26] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:08:28] "GET /search?q=app HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+PS C:\Users\prachi sarin\OneDrive\SmartWordSearch> .\venv\Scripts\python.exe app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+127.0.0.1 - - [02/Nov/2026 19:11:01] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:11:03] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:11:03] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:11:03] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:11:05] "GET /search?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:11:07] "GET /search?q=apple HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:14:01] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:15] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:22] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:22] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:23] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:23] "GET /suggest?q=appl HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:25] "GET /search?q=apple HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:31] "GET /suggest?q=appl HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:31] "GET /suggest?q=appl\\ HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:32] "GET /suggest?q=appl HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:32] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:33] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:33] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:34] "GET /suggest?q=b HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:34] "GET /suggest?q=ba HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:35] "GET /suggest?q=ban HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:35] "GET /suggest?q=bana HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:36] "GET /suggest?q=banan HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:36] "GET /suggest?q=banana HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:38] "GET /search?q=banana HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:16:39] "GET /search?q=banana HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+ * Detected change in 'C:\\Users\\prachi sarin\\OneDrive\\SmartWordSearch\\trie.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+PS C:\Users\prachi sarin\OneDrive\SmartWordSearch> .\venv\Scripts\python.exe app.py
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 934-695-527
+127.0.0.1 - - [02/Nov/2026 19:24:24] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:25:22] "GET /?utm_source=chatgpt.com HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:25:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:25:45] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:25:45] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:25:45] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:05] "GET /suggest?q=appl HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:05] "GET /suggest?q=apple HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:07] "GET /search?q=apple HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:21] "POST /add-word HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:24] "GET /suggest?q=appl HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:25] "GET /suggest?q=app HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:25] "GET /suggest?q=ap HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:25] "GET /suggest?q=a HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:25] "GET /suggest?q=m HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:26] "GET /suggest?q=ma HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:26] "GET /suggest?q=man HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:27] "GET /suggest?q=mang HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:27] "GET /suggest?q=mango HTTP/1.1" 200 -
+127.0.0.1 - - [02/Nov/2026 19:26:29] "GET /search?q=mango HTTP/1.1" 200 -

@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Autocomplete & Word Search Engine</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #263b5e;
+        }
+
+        .subtitle {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        input:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+
+        button {
+            padding: 13px 22px;
+            border: none;
+            border-radius: 10px;
+            background: #667eea;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background: #5265d5;
+        }
+
+        #suggestions {
+            width: 100%;
+            text-align: left;
+        }
+
+        .suggestion {
+            padding: 12px;
+            background: #f5f6ff;
+            border: 1px solid #e5e7f5;
+            cursor: pointer;
+        }
+
+        .suggestion:hover {
+            background: #e4e9ff;
+        }
+
+        #result {
+            margin-top: 20px;
+            color: #263b5e;
+        }
+
+        .section {
+            margin-top: 30px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        #history {
+            text-align: left;
+            color: #555;
+        }
+
+        #addMessage {
+            color: #5265d5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Smart Autocomplete & Word Search Engine</h1>
+
+    <p class="subtitle">
+        Search smarter with Trie-based autocomplete!
+    </p>
+
+    <!-- Search section -->
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Start typing a word..."
+        autocomplete="off"
+    >
+
+    <div id="suggestions"></div>
+
+    <button onclick="searchWord()">Search</button>
+
+    <div id="result"></div>
+
+    <!-- Search history -->
+    <div class="section">
+
+        <h3>Recent Searches</h3>
+
+        <ul id="history"></ul>
+
+    </div>
+
+    <!-- Add new word -->
+    <div class="section">
+
+        <h3>Add a New Word</h3>
+
+        <input
+            type="text"
+            id="newWord"
+            placeholder="Enter a new word..."
+        >
+
+        <button onclick="addWord()">Add Word</button>
+
+        <p id="addMessage"></p>
+
+    </div>
+
+</div>
+
+<script>
+
+const input = document.getElementById("searchInput");
+const suggestions = document.getElementById("suggestions");
+
+let searchHistory = [];
+
+// Autocomplete
+input.addEventListener("input", async function() {
+
+    const value = input.value.trim();
+
+    suggestions.innerHTML = "";
+
+    if (!value) return;
+
+    try {
+
+        const response = await fetch(
+            `/suggest?q=${encodeURIComponent(value)}`
+        );
+
+        const words = await response.json();
+
+        words.forEach(word => {
+
+            const item = document.createElement("div");
+
+            item.className = "suggestion";
+            item.textContent = word;
+
+            item.onclick = function() {
+                input.value = word;
+                suggestions.innerHTML = "";
+                searchWord();
+            };
+
+            suggestions.appendChild(item);
+
+        });
+
+    } catch (error) {
+
+        console.error("Suggestion error:", error);
+
+    }
+
+});
+
+
+// Search word
+async function searchWord() {
+
+    const value = input.value.trim().toLowerCase();
+
+    const result = document.getElementById("result");
+
+    if (!value) {
+        result.textContent = "Please enter a word.";
+        return;
+    }
+
+    try {
+
+        const response = await fetch(
+            `/search?q=${encodeURIComponent(value)}`
+        );
+
+        const data = await response.json();
+
+        result.innerHTML = "";
+
+        if (data.found) {
+
+            const heading = document.createElement("h3");
+            heading.textContent = "Word Found!";
+
+            const paragraph = document.createElement("p");
+            paragraph.textContent = data.word;
+
+            result.appendChild(heading);
+            result.appendChild(paragraph);
+
+        } else {
+
+            result.textContent = "Word Not Found!";
+
+        }
+
+        // Update search history
+        if (!searchHistory.includes(value)) {
+
+            searchHistory.unshift(value);
+
+            const historyList = document.getElementById("history");
+
+            historyList.innerHTML = "";
+
+            searchHistory.forEach(word => {
+
+                const item = document.createElement("li");
+                item.textContent = word;
+
+                historyList.appendChild(item);
+
+            });
+
+        }
+
+    } catch (error) {
+
+        console.error("Search error:", error);
+        result.textContent = "Something went wrong. Please try again.";
+
+    }
+
+}
+
+
+// Add new word
+async function addWord() {
+
+    const wordInput = document.getElementById("newWord");
+
+    const message = document.getElementById("addMessage");
+
+    const word = wordInput.value.trim();
+
+    if (!word) {
+
+        message.textContent = "Please enter a word.";
+        return;
+
+    }
+
+    try {
+
+        const response = await fetch("/add-word", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                word: word
+            })
+
+        });
+
+        const data = await response.json();
+
+        message.textContent = data.message;
+
+        if (data.success) {
+
+            wordInput.value = "";
+
+        }
+
+    } catch (error) {
+
+        console.error("Add word error:", error);
+
+        message.textContent = "Could not add the word.";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
